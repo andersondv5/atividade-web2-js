@@ -1,0 +1,66 @@
+body {
+
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 40px;
+  transition: background-color 0.4s;
+
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.botoes {
+  margin-bottom: 20px;
+}
+
+button {
+
+  margin: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background-color: #333;
+  color: white;
+
+}
+
+button:hover {
+  background-color: #555;
+}
+
+p {
+  font-size: 18px;
+}
+
+.destacado {
+  color: red;
+  font-weight: bold;
+}
+
+.oculto {
+  display: none;
+}
+
+.fundoEscuro {
+  background-color: #111;
+  color: white;
+}
+
+#container p {
+
+  background-color: #eee;
+  padding: 10px;
+  margin: 10px auto;
+  width: 300px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+#container p:hover {
+  background-color: #ddd;
+}
